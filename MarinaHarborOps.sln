@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarinaHarborOps.Core", "MarinaHarborOps.Core\MarinaHarborOps.Core.csproj", "{31E12533-0AF5-4102-BB37-B74A864D1104}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarinaHarborOps.Infrastructure", "MarinaHarborOps.Infrastructure\MarinaHarborOps.Infrastructure.csproj", "{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarinaHarborOps.API", "MarinaHarborOps.API\MarinaHarborOps.API.csproj", "{6F41C3A4-EBBF-46F6-AA95-5D37539E8DE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31E12533-0AF5-4102-BB37-B74A864D1104}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31E12533-0AF5-4102-BB37-B74A864D1104}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31E12533-0AF5-4102-BB37-B74A864D1104}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31E12533-0AF5-4102-BB37-B74A864D1104}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F41C3A4-EBBF-46F6-AA95-5D37539E8DE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F41C3A4-EBBF-46F6-AA95-5D37539E8DE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F41C3A4-EBBF-46F6-AA95-5D37539E8DE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F41C3A4-EBBF-46F6-AA95-5D37539E8DE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

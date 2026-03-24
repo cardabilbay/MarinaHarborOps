@@ -1,0 +1,7 @@
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.API\obj\Debug\net8.0\MarinaHarborOps.API.MvcApplicationPartsAssemblyInfo.cache

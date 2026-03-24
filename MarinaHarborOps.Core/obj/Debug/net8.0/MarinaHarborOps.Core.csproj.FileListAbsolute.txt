@@ -1,0 +1,12 @@
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\bin\Debug\net8.0\MarinaHarborOps.Core.deps.json
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\bin\Debug\net8.0\MarinaHarborOps.Core.dll
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\bin\Debug\net8.0\MarinaHarborOps.Core.pdb
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.dll
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\refint\MarinaHarborOps.Core.dll
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\MarinaHarborOps.Core.pdb
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Core\obj\Debug\net8.0\ref\MarinaHarborOps.Core.dll

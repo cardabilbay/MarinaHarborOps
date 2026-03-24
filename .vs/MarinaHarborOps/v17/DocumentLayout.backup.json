@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|c:\\users\\asus\\desktop\\xai\\t-elk3ksbefq4vtddj2n7uc\\marinaharborops.infrastructure\\data\\seed\\userseedconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|solutionrelative:marinaharborops.infrastructure\\data\\seed\\userseedconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|c:\\users\\asus\\desktop\\xai\\t-elk3ksbefq4vtddj2n7uc\\marinaharborops.infrastructure\\migrations\\20260322132122_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|solutionrelative:marinaharborops.infrastructure\\migrations\\20260322132122_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|c:\\users\\asus\\desktop\\xai\\t-elk3ksbefq4vtddj2n7uc\\marinaharborops.infrastructure\\migrations\\marinaharboropsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|solutionrelative:marinaharborops.infrastructure\\migrations\\marinaharboropsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|c:\\users\\asus\\desktop\\xai\\t-elk3ksbefq4vtddj2n7uc\\marinaharborops.infrastructure\\migrations\\20260322155624_addallentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EFDA64-5243-4DFF-9FE2-7316BF3114A4}|MarinaHarborOps.Infrastructure\\MarinaHarborOps.Infrastructure.csproj|solutionrelative:marinaharborops.infrastructure\\migrations\\20260322155624_addallentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserSeedConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Data\\Seed\\UserSeedConfiguration.cs",
+              "RelativeDocumentMoniker": "MarinaHarborOps.Infrastructure\\Data\\Seed\\UserSeedConfiguration.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Data\\Seed\\UserSeedConfiguration.cs",
+              "RelativeToolTip": "MarinaHarborOps.Infrastructure\\Data\\Seed\\UserSeedConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:13:52.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MarinaHarborOpsDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\MarinaHarborOpsDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "MarinaHarborOps.Infrastructure\\Migrations\\MarinaHarborOpsDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\MarinaHarborOpsDbContextModelSnapshot.cs",
+              "RelativeToolTip": "MarinaHarborOps.Infrastructure\\Migrations\\MarinaHarborOpsDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:23.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260322132122_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\20260322132122_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MarinaHarborOps.Infrastructure\\Migrations\\20260322132122_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\20260322132122_InitialCreate.cs",
+              "RelativeToolTip": "MarinaHarborOps.Infrastructure\\Migrations\\20260322132122_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:20.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260322155624_AddAllEntities.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\20260322155624_AddAllEntities.cs",
+              "RelativeDocumentMoniker": "MarinaHarborOps.Infrastructure\\Migrations\\20260322155624_AddAllEntities.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\xai\\t-eLk3KSBefQ4vtdDj2N7UC\\MarinaHarborOps.Infrastructure\\Migrations\\20260322155624_AddAllEntities.cs",
+              "RelativeToolTip": "MarinaHarborOps.Infrastructure\\Migrations\\20260322155624_AddAllEntities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:19.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

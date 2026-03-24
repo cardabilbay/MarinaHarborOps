@@ -1,0 +1,5 @@
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Infrastructure\obj\Debug\net8.0\MarinaHarborOps.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Infrastructure\obj\Debug\net8.0\MarinaHarborOps.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Infrastructure\obj\Debug\net8.0\MarinaHarborOps.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Infrastructure\obj\Debug\net8.0\MarinaHarborOps.Infrastructure.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\xai\t-eLk3KSBefQ4vtdDj2N7UC\MarinaHarborOps.Infrastructure\obj\Debug\net8.0\MarinaHarborOps.Infrastructure.csproj.CoreCompileInputs.cache
